@@ -60,7 +60,7 @@ jobs:
                 libudev-dev \
                 librust-wayland-commons-dev \
                 librust-wayland-sys-dev \
-                libwayland-client++0 \
+                libwayland-client++1 \
                 libwayland-client0 \
                 git
       - name: Install JS dependencies
